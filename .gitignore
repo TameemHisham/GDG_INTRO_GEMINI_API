@@ -1,0 +1,11 @@
+.env
+.venv
+__pycache__/
+*.py[oc]
+node_modules/
+*.class
+*.jar
+build/
+dist/
+.DS_Store
+java/target/

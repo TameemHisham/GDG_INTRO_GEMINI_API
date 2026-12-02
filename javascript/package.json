@@ -1,0 +1,9 @@
+{
+  "name": "gemini-hello",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "dotenv": "^18.0.0"
+  }
+}
